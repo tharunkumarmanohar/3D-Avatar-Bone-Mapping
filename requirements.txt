@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+mediapipe
+tensorflow
+pyttsx3
+nltk
+websockets
